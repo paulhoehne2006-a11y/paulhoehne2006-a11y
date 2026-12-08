@@ -1,6 +1,6 @@
 ### Hi, ich bin Paul
 
-Ich wohne in Frankfurt und baue meistens Sachen, die ich selbst brauche. Mein Fernseher hat einen eigenen Launcher, die RGB-Lüfter im PC laufen über meine eigene App, und das Auto schickt seine Werte aufs Handy.
+Ich wohne in Frankfurt und baue meistens Sachen, die ich selbst brauche. Mein Fernseher läuft mit einem eigenen Launcher, und die RGB-Beleuchtung im PC steuere ich mit Prisma.
 
 <table>
   <tr>
@@ -21,22 +21,12 @@ Ich wohne in Frankfurt und baue meistens Sachen, die ich selbst brauche. Mein Fe
       </a>
       <p align="left">
         <b><a href="https://github.com/paulhoehne2006-a11y/prisma-rgb">Prisma – RGB Studio</a></b><br />
-        Eine Windows-App für alle RGB-Geräte: Lüfter, RAM, Tastatur und Maus über OpenRGB, dazu WLED und Hue. Mit Audio-Visualizer und Ambilight.<br />
+        Eine Windows-App für alle RGB-Geräte: Lüfter, RAM, Tastatur und Maus über OpenRGB, dazu WLED und Hue. Mit Audio-Visualizer und Ambilight. Weiterentwicklung von <a href="https://github.com/tn082k6/prisma-rgb">tn082k6/prisma-rgb</a>.<br />
         <sub>JavaScript · Python · OpenRGB</sub>
       </p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/paulhoehne2006-a11y/auto-app-android">
-        <img src="https://raw.githubusercontent.com/paulhoehne2006-a11y/auto-app-android/main/golf_3.png" width="100%" alt="Golf 7" />
-      </a>
-      <p align="left">
-        <b><a href="https://github.com/paulhoehne2006-a11y/auto-app-android">Auto App</a></b><br />
-        Für meinen Golf 7: Live-Werte über einen ELM327-Adapter, Tankbuch, Serviceheft und Rechnungen. Läuft auf Android, iPhone und Windows.<br />
-        <sub>Kotlin Multiplatform · Compose Multiplatform</sub>
-      </p>
-    </td>
     <td width="50%" valign="top">
 <pre>✗ BR-CO-15
   Gesamtbetrag stimmt nicht.
@@ -49,10 +39,16 @@ Ich wohne in Frankfurt und baue meistens Sachen, die ich selbst brauche. Mein Fe
         <sub>EN 16931 · XRechnung · ZUGFeRD</sub>
       </p>
     </td>
+    <td width="50%" valign="top">
+      <p>
+        <b><a href="https://github.com/paulhoehne2006-a11y/dynamic-island-kompakt">dynamic-island-kompakt</a></b><br />
+        Schmalere Variante des Windhawk-Mods „Dynamic Island for Windows“: eingeklappt nur Uhrzeit und Album-Cover, beim Drüberfahren der volle Player.<br />
+        <sub>C++ · Windhawk</sub>
+      </p>
+    </td>
   </tr>
 </table>
 
-Sonst noch: [dynamic-island-kompakt](https://github.com/paulhoehne2006-a11y/dynamic-island-kompakt), eine schmalere Variante des Windhawk-Mods „Dynamic Island for Windows“.
 
 #### Zuletzt dran gearbeitet
 
