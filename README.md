@@ -1,6 +1,6 @@
 ### Hi, ich bin Paul
 
-Ich wohne in Frankfurt und baue meistens Sachen, die ich selbst brauche. Mein Fernseher läuft mit einem eigenen Launcher, und die RGB-Beleuchtung im PC steuere ich mit Prisma.
+Ich wohne in Frankfurt und baue meistens Sachen, die ich selbst brauche. Mein Fernseher läuft mit einem eigenen Launcher, und für Android habe ich eine Jugendschutz-App gebaut.
 
 <table>
   <tr>
@@ -16,13 +16,14 @@ Ich wohne in Frankfurt und baue meistens Sachen, die ich selbst brauche. Mein Fe
       </p>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/paulhoehne2006-a11y/prisma-rgb">
-        <img src="https://raw.githubusercontent.com/paulhoehne2006-a11y/prisma-rgb/main/ui/prisma.png" height="200" alt="Prisma" />
+      <a href="https://github.com/paulhoehne2006-a11y/InternetFreiheit">
+        <img src="https://raw.githubusercontent.com/paulhoehne2006-a11y/InternetFreiheit/main/docs/screenshots/child_home.png" height="230" alt="InternetFreiheit, Ansicht fürs Kind" />
+        <img src="https://raw.githubusercontent.com/paulhoehne2006-a11y/InternetFreiheit/main/docs/screenshots/parent_pin.png" height="230" alt="InternetFreiheit, Eltern-PIN" />
       </a>
       <p align="left">
-        <b><a href="https://github.com/paulhoehne2006-a11y/prisma-rgb">Prisma – RGB Studio</a></b><br />
-        Eine Windows-App für alle RGB-Geräte: Lüfter, RAM, Tastatur und Maus über OpenRGB, dazu WLED und Hue. Mit Audio-Visualizer und Ambilight. Weiterentwicklung von <a href="https://github.com/tn082k6/prisma-rgb">tn082k6/prisma-rgb</a>.<br />
-        <sub>JavaScript · Python · OpenRGB</sub>
+        <b><a href="https://github.com/paulhoehne2006-a11y/InternetFreiheit">InternetFreiheit</a></b><br />
+        Jugendschutz-App: Eltern legen fest, welche Apps wann und wie lange laufen dürfen, und können einzelnen Apps das Internet abdrehen. Läuft komplett lokal, ohne Konto und ohne Cloud.<br />
+        <sub>Kotlin · Jetpack Compose · Room · Hilt</sub>
       </p>
     </td>
   </tr>
