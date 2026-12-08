@@ -1,6 +1,6 @@
-### Hi, ich bin Paul
+### Hi,
 
-Ich wohne in Frankfurt und baue meistens Sachen, die ich selbst brauche. Mein Fernseher läuft mit einem eigenen Launcher, und für Android habe ich eine Jugendschutz-App gebaut.
+Ich baue meistens Sachen, die ich oder mein Umfeld brauchen.
 
 <table>
   <tr>
