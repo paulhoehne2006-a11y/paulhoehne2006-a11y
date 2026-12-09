@@ -54,11 +54,11 @@ Ich baue meistens Sachen, die ich oder mein Umfeld brauchen.
 #### Zuletzt dran gearbeitet
 
 <!-- recent:start -->
-- [LG-Remote-Android](https://github.com/paulhoehne2006-a11y/LG-Remote-Android) <sub>6. Dez. 2026</sub>
-- [docflow-releases](https://github.com/paulhoehne2006-a11y/docflow-releases) <sub>2. Dez. 2026</sub>
+- [docflow-releases](https://github.com/paulhoehne2006-a11y/docflow-releases) <sub>9. Dez. 2026</sub>
+- [LG-Remote-Android](https://github.com/paulhoehne2006-a11y/LG-Remote-Android) <sub>8. Dez. 2026</sub>
+- [InternetFreiheit](https://github.com/paulhoehne2006-a11y/InternetFreiheit) <sub>8. Dez. 2026</sub>
 - [klarxml-feedback](https://github.com/paulhoehne2006-a11y/klarxml-feedback) <sub>23. Nov. 2026</sub>
 - [Modern-LG-Hub](https://github.com/paulhoehne2006-a11y/Modern-LG-Hub) <sub>21. Nov. 2026</sub>
-- [dynamic-island-kompakt](https://github.com/paulhoehne2006-a11y/dynamic-island-kompakt) <sub>20. Nov. 2026</sub>
 <!-- recent:end -->
 
 #### Womit ich arbeite
