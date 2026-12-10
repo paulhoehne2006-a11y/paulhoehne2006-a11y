@@ -54,7 +54,7 @@ Ich baue meistens Sachen, die ich oder mein Umfeld brauchen.
 #### Zuletzt dran gearbeitet
 
 <!-- recent:start -->
-- [docflow-releases](https://github.com/paulhoehne2006-a11y/docflow-releases) <sub>9. Dez. 2026</sub>
+- [paperbeaver-releases](https://github.com/paulhoehne2006-a11y/paperbeaver-releases) <sub>9. Dez. 2026</sub>
 - [LG-Remote-Android](https://github.com/paulhoehne2006-a11y/LG-Remote-Android) <sub>8. Dez. 2026</sub>
 - [InternetFreiheit](https://github.com/paulhoehne2006-a11y/InternetFreiheit) <sub>8. Dez. 2026</sub>
 - [klarxml-feedback](https://github.com/paulhoehne2006-a11y/klarxml-feedback) <sub>23. Nov. 2026</sub>
