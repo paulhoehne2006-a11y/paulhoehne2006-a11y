@@ -54,8 +54,8 @@ Ich baue meistens Sachen, die ich oder mein Umfeld brauchen.
 #### Zuletzt dran gearbeitet
 
 <!-- recent:start -->
+- [paperbeaver-releases](https://github.com/paulhoehne2006-a11y/paperbeaver-releases) <sub>22. Dez. 2026</sub>
 - [InternetFreiheit](https://github.com/paulhoehne2006-a11y/InternetFreiheit) <sub>20. Dez. 2026</sub>
-- [paperbeaver-releases](https://github.com/paulhoehne2006-a11y/paperbeaver-releases) <sub>20. Dez. 2026</sub>
 - [Modern-LG-Hub](https://github.com/paulhoehne2006-a11y/Modern-LG-Hub) <sub>20. Dez. 2026</sub>
 - [LG-Remote-Android](https://github.com/paulhoehne2006-a11y/LG-Remote-Android) <sub>20. Dez. 2026</sub>
 - [lockprism](https://github.com/paulhoehne2006-a11y/lockprism) <sub>15. Dez. 2026</sub>
